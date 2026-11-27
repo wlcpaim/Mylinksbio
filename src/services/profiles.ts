@@ -39,7 +39,7 @@ export async function createProfileIfNotExists(userId: string, email: string): P
     username: username || 'user' + Date.now(),
     full_name: 'Novo Usuário',
     bio: 'Bem-vindo ao meu BioSphere!',
-    avatar_url: 'https:' + '//images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=400&auto=format&fit=crop&q=80',
+    avatar_url: 'https:/' + '/images.unsplash.com/photo-1535713875002-d1d0cf377fde?w=400&auto=format&fit=crop&q=80',
     theme_config: {
       background: '#09090b',
       buttonColor: '#10b981',

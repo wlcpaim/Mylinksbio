@@ -70,7 +70,7 @@ export const Home: React.FC = () => {
               </div>
               <h3 className="text-xl font-bold mb-3">Segurança Supabase</h3>
               <p className="text-zinc-400 text-sm leading-relaxed">
-                Autenticação robusta, proteção RLS no banco de dados e painel administrativo 100% isolado.
+                Autenticação robusta, proteção RLS no banco de dados e painel de controle 100% isolado.
               </p>
             </div>
           </div>
