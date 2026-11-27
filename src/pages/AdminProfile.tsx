@@ -136,7 +136,7 @@ export const AdminProfile: React.FC = () => {
                   type="url"
                   value={avatarUrl}
                   onChange={(e) => setAvatarUrl(e.target.value)}
-                  placeholder="https://exemplo.com/foto.jpg"
+                  placeholder="exemplo.com/foto.jpg"
                   className="w-full bg-zinc-950 border border-zinc-800 rounded-xl px-3 py-2 text-sm text-zinc-100 focus:outline-none focus:border-emerald-500"
                 />
               </div>

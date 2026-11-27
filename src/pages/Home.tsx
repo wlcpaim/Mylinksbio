@@ -79,7 +79,7 @@ export const Home: React.FC = () => {
 
       {/* Footer */}
       <footer className="py-12 border-t border-zinc-800 text-center text-zinc-500 text-sm">
-        <p>© {new Date().getFullYear()} BioSphere SaaS. Todos os direitos reservados. · <Link to="/admin" className="hover:underline">Área Restrita</Link></p>
+        <p>© 2026 BioSphere. Todos os direitos reservados.</p>
       </footer>
     </div>
   );

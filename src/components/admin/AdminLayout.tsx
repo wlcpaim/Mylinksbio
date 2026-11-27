@@ -17,6 +17,11 @@ export const AdminLayout: React.FC = () => {
       navigate('/admin/login');
       return;
     }
+    const { data: roleData, error } = await supabase.rpc('generated_app_role');
+    if (error || roleData !== 'admin') {
+      navigate('/admin/login');
+      return;
+    }
     setLoading(false);
   }
 

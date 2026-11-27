@@ -17,7 +17,7 @@
       "name": "links",
       "publicRead": true,
       "columns": [
-        {"name": "profile_id", "type": "uuid", "required": true, "references": "profiles(id)"},
+        {"name": "profile_id", "type": "uuid", "required": true, "references": "profiles"},
         {"name": "title", "type": "text", "required": true},
         {"name": "url", "type": "text", "required": true},
         {"name": "icon", "type": "text", "required": false},
@@ -30,7 +30,7 @@
       "name": "analytics_events",
       "publicRead": false,
       "columns": [
-        {"name": "link_id", "type": "uuid", "required": true, "references": "links(id)"},
+        {"name": "link_id", "type": "uuid", "required": true, "references": "links"},
         {"name": "user_agent", "type": "text", "required": false},
         {"name": "ip_address", "type": "text", "required": false}
       ]
