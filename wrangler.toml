@@ -1,0 +1,12 @@
+name = "acessos"
+main = "src/index.ts"
+compatibility_date = "2025-09-01"
+
+[[kv_namespaces]]
+binding = "DATA"
+
+[vars]
+TURNSTILE_SITE_KEY = "0x4AAAAAAGqBb9ppnoi00Fxh"
+TURNSTILE_SECRET = "0x4AAAAAAGqBb3rg2-73zBE5EQ4bUG1BDHc"
+ADMIN_PIN = "484129"
+COOKIE_SECRET = "25d8644a0ae8345757b1be90d48536445377ae835e69c288c10aa69c3e44e071"
